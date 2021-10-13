@@ -1,4 +1,4 @@
-## ThaiMoung project documentation 
-[[Vision Statement]]   
-[[Requirements]]  
-[[Iteration 1 Plan]]  
+# ThaiMoung project documentation 
+* [[Vision Statement]]   
+* [[Requirements]]  
+* [[Iteration 1 Plan]]  
