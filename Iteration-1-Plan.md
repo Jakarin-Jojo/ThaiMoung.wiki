@@ -3,6 +3,9 @@ The objective of this iteration is to complete the document wiki on GitHub, Init
 
 ## Features 
 1. wiki Homepage.  
+2. wiki vision statement page.
+3. wiki requirements page.
+4. wiki Iteration 1 Plan page.
 
 ## Acceptance Criteria
 1. wiki page can link to the other.  
