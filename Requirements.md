@@ -1,5 +1,3 @@
-## Requirements
-
 1. Users can search any forum topic and username.  
 2. Users can filter categories (Sports, Fashion, Technology, Entertainment, ETC.)  
 3. Users can create a forum and need to identify categories.  
