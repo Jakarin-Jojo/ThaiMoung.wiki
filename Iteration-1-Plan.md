@@ -6,6 +6,7 @@ The objective of this iteration is to complete the document wiki on GitHub, Init
 
 ## Acceptance Criteria
 1. wiki page can link to the other.  
-2. In Iteration 1 Plan have an information about Goal, Features, TaskBoard and Acceptance Criteria.
+2. In Iteration 1 Plan have an information about Goal, Features and Acceptance Criteria.
+3. In Iteration 1 Plan have an hyperlink to Task Board.
 
 ## [TaskBoard](https://github.com/Jakarin-Jojo/ThaiMoung/projects/2)
