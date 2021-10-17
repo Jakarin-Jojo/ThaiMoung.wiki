@@ -16,3 +16,7 @@ The objective of this iteration is to complete the document wiki on GitHub, Init
 
 ## [TaskBoard](https://github.com/Jakarin-Jojo/ThaiMoung/projects/2)
 ## Retrospective
+**What have we done ?**
+* 
+**What needs improvement?**
+* 
