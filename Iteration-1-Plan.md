@@ -20,5 +20,6 @@ The objective of this iteration is to complete the document wiki on GitHub, Init
 1. Set up the project repository on GitHub.  
 2. Complete document wiki on GitHub.  
 3. Initialize Web.  
+
 **What needs improvement?**  
 1. 
