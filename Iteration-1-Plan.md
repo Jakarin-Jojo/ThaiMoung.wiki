@@ -6,12 +6,13 @@ The objective of this iteration is to complete the document wiki on GitHub, Init
 2. wiki vision statement page.
 3. wiki requirements page.
 4. wiki Iteration 1 Plan page.
-5. Have an CI/CD in project.
+5. Have a CI/CD in the project.
 
 ## Acceptance Criteria
 1. wiki page can link to the other.  
-2. In Iteration 1 Plan have an information about Goal, Features and Acceptance Criteria.
-3. In Iteration 1 Plan have an hyperlink to Task Board.
-4. The CI and Coverage "badges" in Gtihub README.md work as valid links.
+2. In Iteration 1 Plan has information about Goals, Features, and Acceptance Criteria.
+3. In Iteration 1 Plan has a hyperlink to Task Board.
+4. The CI and Coverage "badges" in Github README.md work as valid links.
 
 ## [TaskBoard](https://github.com/Jakarin-Jojo/ThaiMoung/projects/2)
+## Retrospective
