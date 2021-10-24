@@ -1,4 +1,7 @@
 # ThaiMoung project documentation 
+
+* [Proposal](https://docs.google.com/document/d/1rzrv2o_gZU1Uh3EQ-Ona6EIYkrj8onRlVrpoh9FInAI/edit#)  
+
 * [[Vision Statement]]   
 
 * [[Requirements]]  
