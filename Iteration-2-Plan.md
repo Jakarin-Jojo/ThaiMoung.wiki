@@ -13,7 +13,7 @@
 ## [TaskBoard](https://github.com/Jakarin-Jojo/ThaiMoung/projects/3)
 ## Retrospective  
 **What have we done?**  
-1. Create mockup sites for main, sign in, and sign up.
+1. Create mockup sites for main forum, sign in, and sign up.
 2. Create a database model.
 
 **What needs improvement?**  
