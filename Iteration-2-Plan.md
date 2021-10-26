@@ -15,6 +15,7 @@
 **What have we done?**  
 1. Create mockup sites for main forum, sign in, and sign up.
 2. Create a database model.
+3. Create an admin user.
 
 **What needs improvement?**  
 1. We should have more suitable iteration plan for each iteration.
