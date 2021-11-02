@@ -11,7 +11,14 @@
 2. The index page have links that can navigate users to forum and profile page
 
 ## [TaskBoard](https://github.com/Jakarin-Jojo/ThaiMoung/projects/5)
-## Retrospective  
-**What have we done?**  
 
-**What needs improvement?**  
+## Retrospective
+  
+**What have we done?**  
+1. Improve main page.
+2. Improve sign in and sign up page.
+3. Create a create forum page.
+4. Link all pages together.
+
+**What needs improvement?** 
+1. We need more frequent meetings in order to update more of all members workflow.
