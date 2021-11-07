@@ -1,6 +1,6 @@
 ## Goal      
 1. Create a sign in feature.
-2. Create a sing up feature.
+2. Create a sign up feature.
 3. Create a create forum feature   
 4. Create a forum detail page.  
 
