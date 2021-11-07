@@ -18,7 +18,8 @@
 ## Retrospective  
 **What have we done?**  
 1. Create a forum detail page.
-2. sign in feature.
+2. Sign in feature.
+3. Create forum feature
 
 **What needs improvement?**  
 1. We should separate our work to smaller pieces. 
