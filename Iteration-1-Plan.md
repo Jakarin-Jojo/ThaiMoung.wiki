@@ -22,5 +22,5 @@ The objective of this iteration is to complete the document wiki on GitHub, Init
 3. Initialize the Web.  
 
 **What needs improvement?**  
-1. Be more careful about committing messages.
+1. Be more careful about the commit messages.
 2. Team members should be more punctual in the next meetings.
