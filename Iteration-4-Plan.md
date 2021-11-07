@@ -20,4 +20,4 @@
 1. Create a forum detail page.
 
 **What needs improvement?**  
-1. We should **not** put too much work in one iteration.
+1. We should separate our work to smaller pieces. 
