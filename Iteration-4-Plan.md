@@ -17,5 +17,6 @@
 ## [TaskBoard](https://github.com/Jakarin-Jojo/ThaiMoung/projects/6)
 ## Retrospective  
 **What have we done?**  
+1. Create a forum detail page.
 
 **What needs improvement?**  
