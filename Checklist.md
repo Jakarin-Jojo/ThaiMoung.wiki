@@ -3,9 +3,9 @@
 * [ ] Indentation and spacing should be correct.  
 * [ ] The code should be understandable. (using `flake8` or `pylint`)  
 * [ ] Well writing comments and docstrings which other programmers are able to maintain the code later.  
-    * no needless comments  
-    * no redundant comments  
-    * comments are consistent in format, length, and level of detail  
+    * No needless comments  
+    * No redundant comments  
+    * Comments are consistent in format, length, and level of detail.  
 * [ ] Use an explanatory variable.  
 
 ## Tests  
@@ -16,7 +16,7 @@
 * [ ] Methods do only one specific thing.  
 
 ## Error Handling  
-* [ ] Parameters valid.  
+* [ ] Parameters are valid.  
 * [ ] Error messages are understandable and complete.
 
  
