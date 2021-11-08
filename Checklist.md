@@ -5,7 +5,7 @@
 * [ ] Well writing comments and docstrings which other programmers are able to maintain the code later.  
     * no needless comments  
     * no redundant comments  
-    * comments consistent in format, length, level of detail  
+    * comments are consistent in format, length, and level of detail  
 * [ ] Use an explanatory variable.  
 
 ## Tests  
@@ -17,6 +17,6 @@
 
 ## Error Handling  
 * [ ] Parameters valid.  
-* [ ] Error messages understandable and complete.
+* [ ] Error messages are understandable and complete.
 
  
