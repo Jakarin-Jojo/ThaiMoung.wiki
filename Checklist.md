@@ -2,7 +2,7 @@
 * [ ] Avoid duplicate code.  
 * [ ] Indentation and spacing should be correct.  
 * [ ] The code should be understandable. (using `flake8` or `pylint`)  
-* [ ] Well writing comments and docstrings which other programmers are able to maintain the code later.  
+* [ ] Well written comments and docstrings which other programmers are able to maintain codes later.  
     * No needless comments  
     * No redundant comments  
     * Comments are consistent in format, length, and level of detail.  
