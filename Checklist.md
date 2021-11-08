@@ -1,0 +1,22 @@
+## Code formatting and code style  
+* [ ] Avoid duplicate code.  
+* [ ] Indentation and spacing should be correct.  
+* [ ] The code should be understandable. (using `flake8` or `pylint`)  
+* [ ] Well writing comments and docstrings which other programmers are able to maintain the code later.  
+    * no needless comments  
+    * no redundant comments  
+    * comments consistent in format, length, level of detail  
+* [ ] Use an explanatory variable.  
+
+## Tests  
+* [ ] Able to detect fails, edge cases and extreme values.  
+
+## Class and function  
+* [ ] No unnecessary methods.  
+* [ ] Methods do only one specific thing.  
+
+## Error Handling  
+* [ ] Parameters valid.  
+* [ ] Error messages understandable and complete.
+
+ 
