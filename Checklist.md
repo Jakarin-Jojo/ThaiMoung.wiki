@@ -9,7 +9,7 @@
 * [ ] Use an explanatory variable.  
 
 ## Tests  
-* [ ] Able to detect fails, edge cases and extreme values.  
+* [ ] Able to detect fails, edge cases, and extreme values.  
 
 ## Class and function  
 * [ ] No unnecessary methods.  
