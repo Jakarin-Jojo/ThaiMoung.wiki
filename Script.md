@@ -9,7 +9,7 @@ Roles and responsibilities:
 - Author: Smith  
 - Reviewer: Bhokin, Chatchawarin  
 
-In the review process, The committers will explain their work along with the screen sharing in Pycharm.
+In the review process, the committers will explain their work along with the screen sharing in Pycharm.
 
 
 ## Postconditions  
