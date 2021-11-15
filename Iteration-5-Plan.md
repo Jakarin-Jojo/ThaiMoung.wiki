@@ -24,5 +24,11 @@
 ## Retrospective
   
 **What have we done?**  
+1. Database system.
+2. Search feature.
+3. Filter category feature.
+4. User profile page.
+5. User profile feature.
 
 **What needs improvement?**  
+1. We should **not** underestimate work time.
