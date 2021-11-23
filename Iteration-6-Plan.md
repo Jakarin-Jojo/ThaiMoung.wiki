@@ -21,9 +21,9 @@
 ## Retrospective
   
 **What have we done?** 
-1. Post reactions
+1. Post reactions.
 2. Show post comments.
-3. Post topics  
+3. Post topics.  
 
 **What needs improvement?** 
 1. Don't keep problems to only oneself. Try to share it with the group so the problems can be fix easier.
